@@ -1,0 +1,4 @@
+-- require('fff').setup({})
+-- vim.keymap.set('n', '<leader>ff', function()
+--   require('fff').find_files()
+-- end, { desc = "Find files (fff)" })

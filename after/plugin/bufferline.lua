@@ -1,0 +1,5 @@
+-- require("bufferline").setup{
+--     diagnostics = false,
+--     -- Set the option `icons` to false to disable icons
+--     icons = false,
+-- }

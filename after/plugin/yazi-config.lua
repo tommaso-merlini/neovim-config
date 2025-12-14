@@ -1,0 +1,17 @@
+-- require("yazi").setup({
+--   -- -- Ghostty supports the Kitty graphics protocol, so we enable it
+--   -- -- to ensure image previews work inside the floating window.
+--   open_for_directories = false,
+--   keymaps = {
+--     show_help = '<f1>',
+--   },
+-- })
+--
+-- vim.keymap.set("n", "<leader>-", function()
+--   require("yazi").yazi()
+-- end, { desc = "Open Yazi (Directory)" })
+--
+-- -- Optional: Open Yazi in the directory of the current file
+-- vim.keymap.set("n", "<leader>cw", function()
+--   require("yazi").yazi(nil, vim.fn.expand("%:p:h"))
+-- end, { desc = "Open Yazi (Current File Dir)" })

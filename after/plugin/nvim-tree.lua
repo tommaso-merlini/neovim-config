@@ -1,0 +1,7 @@
+-- require("nvim-tree").setup()
+--
+-- -- Toggle Nvim Tree with Ctrl+b
+-- vim.api.nvim_set_keymap('n', '<C-b>', ':NvimTreeToggle<CR>', { noremap = true, silent = true })
+--
+-- -- Configure Nvim Tree to close automatically when a file is opened
+-- vim.g.nvim_tree_quit_on_open = 1

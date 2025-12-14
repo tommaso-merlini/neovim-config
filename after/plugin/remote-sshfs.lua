@@ -1,0 +1,38 @@
+-- -- Load the telescope extension
+-- require('telescope').load_extension('remote-sshfs')
+--
+-- -- Configure remote-sshfs
+-- require('remote-sshfs').setup({
+--     connections = {
+--         ssh_configs = {
+--             vim.fn.expand "$HOME" .. "/.ssh/config",
+--         },
+--     },
+-- })
+--
+-- -- Add keymaps
+-- local api = require('remote-sshfs.api')
+-- vim.keymap.set('n', '<leader>rc', api.connect, {})
+-- vim.keymap.set('n', '<leader>rd', function()
+--     api.disconnect()
+--     vim.notify("SSH Connection Closed", vim.log.levels.INFO)
+-- end, {})
+-- vim.keymap.set('n', '<leader>re', api.edit, {})
+--
+-- -- Optional: Override telescope find_files and live_grep
+-- local builtin = require("telescope.builtin")
+-- local connections = require("remote-sshfs.connections")
+-- vim.keymap.set("n", "<leader>ff", function()
+--     if connections.is_connected then
+--         api.find_files()
+--     else
+--         builtin.find_files()
+--     end
+-- end, {})
+-- vim.keymap.set("n", "<leader>fg", function()
+--     if connections.is_connected then
+--         api.live_grep()
+--     else
+--         builtin.live_grep()
+--     end
+-- end, {})
