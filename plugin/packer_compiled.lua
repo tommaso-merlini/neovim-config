@@ -105,6 +105,11 @@ _G.packer_plugins = {
     path = "/home/tommaso/.local/share/nvim/site/pack/packer/start/bufferline.nvim",
     url = "https://github.com/akinsho/bufferline.nvim"
   },
+  ["cinnamon.nvim"] = {
+    loaded = true,
+    path = "/home/tommaso/.local/share/nvim/site/pack/packer/start/cinnamon.nvim",
+    url = "https://github.com/declancm/cinnamon.nvim"
+  },
   ["citruszest.nvim"] = {
     loaded = true,
     path = "/home/tommaso/.local/share/nvim/site/pack/packer/start/citruszest.nvim",
@@ -180,6 +185,11 @@ _G.packer_plugins = {
     path = "/home/tommaso/.local/share/nvim/site/pack/packer/start/neovim",
     url = "https://github.com/rose-pine/neovim"
   },
+  ["neovim-ayu"] = {
+    loaded = true,
+    path = "/home/tommaso/.local/share/nvim/site/pack/packer/start/neovim-ayu",
+    url = "https://github.com/shatur/neovim-ayu"
+  },
   ["null-ls.nvim"] = {
     loaded = true,
     path = "/home/tommaso/.local/share/nvim/site/pack/packer/start/null-ls.nvim",
@@ -249,6 +259,11 @@ _G.packer_plugins = {
     loaded = true,
     path = "/home/tommaso/.local/share/nvim/site/pack/packer/start/remote-sshfs.nvim",
     url = "https://github.com/nosduco/remote-sshfs.nvim"
+  },
+  ["smear-cursor.nvim"] = {
+    loaded = true,
+    path = "/home/tommaso/.local/share/nvim/site/pack/packer/start/smear-cursor.nvim",
+    url = "https://github.com/sphamba/smear-cursor.nvim"
   },
   ["solarized-osaka.nvim"] = {
     loaded = true,

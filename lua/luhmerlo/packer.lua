@@ -36,6 +36,9 @@ return require('packer').startup(function(use)
     use { "mofiqul/vscode.nvim" }
     use { "slugbyte/lackluster.nvim" }
     use { "vim/colorschemes" }
+    use { "shatur/neovim-ayu" }
+    use { "sphamba/smear-cursor.nvim" }
+    use { "declancm/cinnamon.nvim" }
     use {
       'dmtrKovalenko/fff.nvim',
       run = 'cargo build --release'

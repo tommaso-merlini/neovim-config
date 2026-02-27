@@ -10,6 +10,9 @@ function ColorMyPencils(color)
     -- color = color or "lackluster-mint" --sonokai
     -- color = color or "koehler"
     -- color = color or "habamax"
+    -- color = color or "ayu" --sonokai
+    -- color = color or "habamax"
+    -- color = color or "retrobox"
 
     -- vim.g.gruvbox_contrast_dark = 'soft'
     vim.cmd.colorscheme(color)
